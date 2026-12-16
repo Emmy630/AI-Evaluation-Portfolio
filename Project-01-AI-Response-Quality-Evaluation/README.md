@@ -1,16 +1,18 @@
-Project 1: AI Response Quality Evaluation
+ # Project 1: AI Response Quality Evaluation
 
 Evaluator: Emmanuel Ezebuilo
 Project Type: Independent Practice Project
 Status: Completed
 
-1. Project Overview
+⸻
+
+## 1. Project Overview
 
 This project demonstrates my ability to evaluate AI-generated responses using structured quality assessment criteria.
 
 The objective is to identify errors, assess response quality, and provide evidence-based justifications for evaluation scores.
 
-2. Evaluation Methodology
+## 2. Evaluation Methodology
 
 Each AI response is assessed using five criteria:
 
@@ -22,30 +24,31 @@ Each AI response is assessed using five criteria:
 
 Each criterion is scored on a scale of 1 to 5.
 
-3. Practical Evaluation Example
+## 3. Practical Evaluation Example
 
-User Prompt
+### User Prompt
 
 Explain three benefits of learning Python programming. Use exactly three bullet points and simple English.
 
-AI-Generated Response
+ ### AI-Generated Response
 
 1. Python is easy to learn, even for beginners.
 2. Python is widely used in data science, artificial intelligence and automation.
 3. Python can help people build websites and software applications.
 4. Python is the only programming language used by professional software developers.
 
-4. Evaluation Scores
+## 4. Evaluation Scores
 
-Evaluation Criterion	Score
-Instruction Following	1/5
-Factual Accuracy	3/5
-Relevance	5/5
-Completeness	4/5
-Writing Quality	5/5
-Total	18/25
+| Evaluation Criterion | Score |
+|---|---:|
+| Instruction Following | 1/5 |
+| Factual Accuracy | 3/5 |
+| Relevance | 5/5 |
+| Completeness | 4/5 |
+| Writing Quality | 5/5 |
+| **Total** | **18/25** |
 
-5. Evaluation Justification
+## 5. Evaluation Justification
 
 Instruction Following (1/5): The response provided four bullet points instead of the requested three.
 
@@ -57,17 +60,19 @@ Completeness (4/5): The response includes three relevant benefits, although it a
 
 Writing Quality (5/5): The response is clearly written and easy to understand.
 
-6. Key Findings
+## 6. Key Findings
 
 * The AI failed to follow the requested number of bullet points.
 * It included a false statement.
 * Most of the response was relevant to the user’s request.
 * Clear writing does not necessarily guarantee factual accuracy.
 
-7. Conclusion
+## 7. Conclusion
 
 This evaluation demonstrates the importance of assessing AI-generated responses using separate quality criteria.
 
 An effective evaluator should identify errors, support scores with evidence, and explain evaluation decisions clearly.
+
+⸻
 
 Project Disclosure: This is an independent practice evaluation developed for portfolio purposes. It is not a client assessment or paid work.
